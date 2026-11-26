@@ -465,7 +465,7 @@
   }
  ],
  "pricing": {
-  "base": "100",
+  "base": "110",
   "minNights": "4",
   "kwhPrice": 0.25,
   "kwhPerNight": "10",
